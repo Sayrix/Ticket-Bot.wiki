@@ -1,5 +1,3 @@
-# Commands
-
 Ticket-Bot deploys slash commands to the configured `guildId` on startup. You can also deploy them manually with:
 
 ```bash

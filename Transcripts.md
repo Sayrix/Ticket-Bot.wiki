@@ -1,5 +1,3 @@
-# Transcripts
-
 Ticket-Bot can generate ticket transcripts and upload them to ticket.pm when a ticket closes.
 
 ## Required Config

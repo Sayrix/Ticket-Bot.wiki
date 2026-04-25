@@ -1,5 +1,3 @@
-# Configuration
-
 Ticket-Bot is configured with `config/config.ts`. The example file is `config/config.example.ts`.
 
 The file exports:

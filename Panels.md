@@ -1,5 +1,3 @@
-# Panels
-
 Panels are public messages users click to open tickets. They are configured under `panels` in `config/config.ts`.
 
 On startup, the bot syncs every configured panel. It reuses the previously tracked panel message when possible, so restarting the bot does not keep posting duplicate panels.

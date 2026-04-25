@@ -1,5 +1,3 @@
-# Ticket Types and Forms
-
 Ticket types define the categories users can choose when they open a ticket. Examples are `general`, `billing`, and `report`.
 
 ## Basic Ticket Type

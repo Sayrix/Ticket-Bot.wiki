@@ -1,5 +1,3 @@
-# Logging
-
 Ticket-Bot can send audit logs for ticket actions to a configured Discord channel.
 
 ## Basic Setup

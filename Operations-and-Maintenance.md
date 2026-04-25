@@ -1,5 +1,3 @@
-# Operations and Maintenance
-
 This page covers routine admin work after Ticket-Bot is installed.
 
 ## Restarting

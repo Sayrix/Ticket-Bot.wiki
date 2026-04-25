@@ -1,5 +1,3 @@
-# Claims and Closing
-
 Ticket-Bot supports optional claim workflows and configurable close behavior.
 
 ## Claim Settings

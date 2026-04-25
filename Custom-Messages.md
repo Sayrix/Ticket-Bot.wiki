@@ -1,5 +1,3 @@
-# Custom Messages
-
 Ticket-Bot message templates live in the `messages/` directory. Config values reference them without the `messages/` prefix or file extension.
 
 Example:

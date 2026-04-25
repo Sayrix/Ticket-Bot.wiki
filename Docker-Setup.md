@@ -1,5 +1,3 @@
-# Docker Setup
-
 Ticket-Bot includes a `Dockerfile` and `docker-compose.yml` for containerized hosting.
 
 ## Files Used by Docker

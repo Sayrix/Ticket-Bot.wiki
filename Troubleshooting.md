@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Use this page when the bot does not start or a ticket workflow fails.
 
 ## Bot Fails to Start

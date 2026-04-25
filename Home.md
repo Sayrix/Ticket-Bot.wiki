@@ -1,5 +1,3 @@
-# Ticket-Bot Wiki
-
 Ticket-Bot is an open-source Discord ticket bot for running private support channels in your server. This wiki documents the current v4 codebase and focuses on self-hosted setup, configuration, day-to-day operation, and customization.
 
 If you used the older v3 documentation at https://doc.ticket.pm/, treat it as historical reference only. The v4 project uses a TypeScript config file, Bun-based scripts, ticket.pm transcript uploads, and a different message-template system.

@@ -1,5 +1,3 @@
-# Installation
-
 This page explains the non-Docker installation path. For containers, see [Docker Setup](Docker-Setup).
 
 ## Requirements

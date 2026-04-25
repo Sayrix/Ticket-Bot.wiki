@@ -1,5 +1,3 @@
-# FAQ
-
 ## Is this documentation for v3 or v4?
 
 This wiki targets the current v4 codebase. The old v3 docs can still be useful for general ideas, but the v4 config and runtime behavior should be documented from this repository.
