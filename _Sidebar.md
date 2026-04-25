@@ -25,8 +25,3 @@
 - [Operations and Maintenance](Operations-and-Maintenance)
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
-
-## Publishing
-
-- [Publishing the Wiki](Publishing-the-Wiki)
-

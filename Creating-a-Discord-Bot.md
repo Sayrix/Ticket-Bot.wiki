@@ -1,5 +1,3 @@
-# Creating a Discord Bot
-
 Ticket-Bot needs a Discord application, bot token, application ID, and access to your Discord server.
 
 ## Create the Application
@@ -31,13 +29,7 @@ The current v4 code starts the gateway with:
 GatewayIntentBits.Guilds
 ```
 
-That means privileged intents are not required for the current codebase:
-
-- Server Members Intent: not required.
-- Message Content Intent: not required.
-- Presence Intent: not required.
-
-You can leave privileged intents disabled unless a future feature specifically asks for them.
+But the Message Content intent is required if you want to use the transcript features.
 
 ## Invite the Bot
 

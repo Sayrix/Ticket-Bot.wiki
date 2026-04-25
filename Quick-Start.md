@@ -1,5 +1,3 @@
-# Quick Start
-
 This page gets Ticket-Bot running with the fewest steps. Use [Installation](Installation) when you need more detail.
 
 ## 1. Requirements
@@ -7,8 +5,7 @@ This page gets Ticket-Bot running with the fewest steps. Use [Installation](Inst
 Install:
 
 - Git
-- Bun 1.0 or newer
-- Node.js 20 or newer
+- Bun 1.0 or newer OR Node.js 20 or newer
 
 Ticket-Bot is built around Bun scripts, but some scripts include a Node fallback.
 
