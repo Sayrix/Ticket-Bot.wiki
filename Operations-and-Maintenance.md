@@ -8,6 +8,13 @@ Local install:
 bun run start
 ```
 
+Node.js/npm install:
+
+```bash
+npm run build
+npm run node:start
+```
+
 Docker:
 
 ```bash
@@ -25,6 +32,16 @@ git pull
 bun install
 bun run drizzle:push
 bun run start
+```
+
+Node.js/npm install:
+
+```bash
+git pull
+npm install
+npm run drizzle:push
+npm run build
+npm run node:start
 ```
 
 Docker:
@@ -49,13 +66,7 @@ The database contains ticket records, panel tracking, close state, claim state, 
 
 ## Command Redeploy
 
-Commands are deployed on startup. To deploy without starting the gateway:
-
-```bash
-bun run deploy:commands
-```
-
-Because commands are deployed to `guildId`, updates should appear quickly in that server.
+Commands are deployed on startup to the configured `guildId`, so updates should appear quickly in that server after a restart.
 
 ## Panel Re-Sync
 

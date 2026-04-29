@@ -4,7 +4,8 @@ This page explains the non-Docker installation path. For containers, see [Docker
 
 Ticket-Bot v4 expects:
 
-- Bun 1.0 or newer OR Node.js 20 or newer
+- Bun 1.0 or newer for the documented setup commands
+- Node.js 20 or newer if you build first and run the compiled output
 - Git
 - A Discord bot token
 - A Discord server where you can invite the bot
@@ -86,13 +87,7 @@ This applies the schema from `src/db/schema.ts`. The schema stores:
 
 ## Slash Commands
 
-The bot deploys slash commands automatically on startup. You can also deploy them manually:
-
-```bash
-bun run deploy:commands
-```
-
-Commands are deployed to the configured `guildId`, so they should appear quickly in that server.
+The bot deploys slash commands automatically on startup. Commands are deployed to the configured `guildId`, so they should appear quickly in that server.
 
 ## Start the Bot
 
@@ -100,12 +95,26 @@ Commands are deployed to the configured `guildId`, so they should appear quickly
 bun run start
 ```
 
+## Run with Node.js and npm
+
+If you prefer Node.js, install dependencies with npm, build the TypeScript output, then run the compiled bot:
+
+```bash
+npm install
+npm run drizzle:push
+npm run build
+npm run node:start
+```
+
+Use Node.js 20 or newer. The `node:start` script runs `dist/src/index.js`, so run `npm run build` again after changing files under `src/`, `config/`, `messages/`, or `i18n/`.
+
 Useful package scripts:
 
 | Command | Purpose |
 | --- | --- |
 | `bun run start` | Start the bot. |
-| `bun run deploy:commands` | Deploy slash commands without keeping the bot online. |
+| `bun run node:start` | Start the compiled output after `bun run build`. |
+| `npm run node:start` | Start the compiled output with Node.js after `npm run build`. |
 | `bun run drizzle:push` | Apply database schema changes. |
 | `bun run typecheck` | Run TypeScript checks. |
 | `bun run lint` | Run Biome linting. |

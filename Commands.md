@@ -1,8 +1,4 @@
-Ticket-Bot deploys slash commands to the configured `guildId` on startup. You can also deploy them manually with:
-
-```bash
-bun run deploy:commands
-```
+Ticket-Bot deploys slash commands to the configured `guildId` on startup.
 
 Most ticket-management commands only work inside a ticket channel.
 

@@ -6,14 +6,6 @@ This wiki targets the current v4 codebase. The old v3 docs can still be useful f
 
 No, not for the current v4 code. The bot uses the `Guilds` gateway intent. Server Members, Message Content, and Presence privileged intents are not required by the current codebase.
 
-## Does the bot deploy commands automatically?
-
-Yes. The bot deploys guild slash commands on startup. You can also run:
-
-```bash
-bun run deploy:commands
-```
-
 ## Where is ticket data stored?
 
 Ticket data is stored in the database configured by `DB_FILE_NAME`. For local SQLite, the recommended path is:

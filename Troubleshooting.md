@@ -49,11 +49,7 @@ If you do not use Administrator, check that the bot can:
 
 ## Slash Commands Do Not Appear
 
-Run:
-
-```bash
-bun run deploy:commands
-```
+Restart the bot so it redeploys guild slash commands.
 
 Then check:
 

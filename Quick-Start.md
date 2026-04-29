@@ -5,9 +5,10 @@ This page gets Ticket-Bot running with the fewest steps. Use [Installation](Inst
 Install:
 
 - Git
-- Bun 1.0 or newer OR Node.js 20 or newer
+- Bun 1.0 or newer
 
-Ticket-Bot is built around Bun scripts, but some scripts include a Node fallback.
+Ticket-Bot can also run built output with Node.js 20 or newer, but the documented setup path uses Bun.
+For Node.js and npm commands, see [Installation](Installation#run-with-nodejs-and-npm).
 
 ## 2. Clone and Install
 
@@ -85,4 +86,3 @@ On startup, the bot:
 - Applies the configured bot presence.
 
 When the bot is ready, open the configured panel channel and test creating a ticket.
-
