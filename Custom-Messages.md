@@ -53,6 +53,118 @@ Components V2 messages use component types such as containers and text displays.
 
 Ticket-Bot automatically adds the Components V2 flag when V2 components are detected or `useComponentsV2` is true.
 
+Use classic embeds when you want the old Discord embed layout instead of Components V2 containers:
+
+- Remove `useComponentsV2: true`.
+- Do not use Components V2 component types such as `Container`, `TextDisplay`, `Section`, `Separator`, `Thumbnail`, `MediaGallery`, or `File`.
+- Put the visible message body in `content` and/or `embeds`.
+- Keep interactive controls as regular action-row components. Ticket-Bot can still inject panel openers and ticket action buttons through slots.
+
+Discord references:
+
+- [Create Message and Embed Object](https://docs.discord.com/developers/resources/message)
+- [Using Message Components](https://docs.discord.com/developers/components/using-message-components)
+- [Components V2 Overview](https://docs.discord.com/developers/components/overview)
+- [Component Reference](https://docs.discord.com/developers/docs/interactions/message-components)
+
+## Example: Classic Embed Panel
+
+This creates a panel with a normal Discord embed. The select menu or buttons configured in `panels` are inserted into the `panel-opener` slot.
+
+```ts
+import { createPanelOpenerSlot } from "@/features/tickets/messages";
+import type { LoadedMessageTemplate } from "@/features/tickets/types";
+
+const openPanelMessage = (): LoadedMessageTemplate => ({
+  content: "Choose the ticket type that fits your issue best.",
+  embeds: [
+    {
+      title: "Support Tickets",
+      description: "Open a ticket and the team will help you as soon as possible.",
+      color: 0xf5c26b,
+      footer: {
+        text: "Powered by Ticket-Bot"
+      }
+    }
+  ],
+  components: [createPanelOpenerSlot()]
+});
+
+export default openPanelMessage;
+```
+
+## Example: Classic Embed Ticket Welcome
+
+This creates a ticket welcome message with a classic embed. Ticket-Bot inserts claim, unclaim, close, and delete buttons into the `actions` slot.
+
+```ts
+import { createMessageSlot } from "@/features/tickets/messages";
+import type { LoadedMessageTemplate } from "@/features/tickets/types";
+
+const ticketOpenedMessage = (): LoadedMessageTemplate => ({
+  content: "{createdByMention}{staffMentions}",
+  embeds: [
+    {
+      title: "{ticketTypeName} Ticket #{ticketNumber}",
+      description: "Thanks for opening a ticket. A staff member will reply here.",
+      color: 0xf5c26b,
+      fields: [
+        {
+          name: "Reason",
+          value: "{reason}"
+        },
+        {
+          name: "Claim status",
+          value: "{claimStatus}"
+        }
+      ],
+      footer: {
+        text: "Powered by Ticket-Bot"
+      }
+    }
+  ],
+  components: [createMessageSlot("actions")]
+});
+
+export default ticketOpenedMessage;
+```
+
+## Example: Components V2 Container
+
+Use Components V2 when you want container layouts, text display blocks, separators, thumbnails, media galleries, or other V2-only components. Do not include `content` or `embeds` in this format.
+
+```ts
+import { ComponentType } from "discord-api-types/v10";
+import { createPanelOpenerSlot } from "@/features/tickets/messages";
+import type { LoadedMessageTemplate } from "@/features/tickets/types";
+
+const openPanelMessage = (): LoadedMessageTemplate => ({
+  useComponentsV2: true,
+  components: [
+    {
+      type: ComponentType.Container,
+      accent_color: 0xf5c26b,
+      components: [
+        {
+          type: ComponentType.TextDisplay,
+          content: "## Support Tickets"
+        },
+        {
+          type: ComponentType.TextDisplay,
+          content: "Open a ticket and the team will help you as soon as possible."
+        },
+        {
+          type: ComponentType.Separator
+        },
+        createPanelOpenerSlot()
+      ]
+    }
+  ]
+});
+
+export default openPanelMessage;
+```
+
 ## Slots
 
 Slots let Ticket-Bot inject runtime controls into your template.
