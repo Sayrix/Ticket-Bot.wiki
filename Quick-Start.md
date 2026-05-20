@@ -49,8 +49,8 @@ Edit `config/config.ts` and replace every placeholder ID with real Discord IDs:
 - `clientId`: your Discord application ID.
 - `guildId`: your server ID.
 - `logs.channelId`: the channel for ticket audit logs.
-- `staffRoleIds`: roles that should manage tickets.
-- `categoryId`: categories where ticket channels should be created.
+- `tickets.staffRoleIds`: roles that should manage tickets.
+- `ticketTypes.*.categoryId`: categories where ticket channels should be created.
 - `panels.*.channelId`: channels where the bot should post ticket panels.
 
 ## 5. Invite the Bot
@@ -61,7 +61,7 @@ In the Discord Developer Portal, create an invite URL with:
 - Scope: `applications.commands`
 - Permission: `Administrator` for the simplest setup
 
-The current v4 bot only requests the `Guilds` gateway intent in code. Privileged intents are not required for the current feature set.
+The current v4 bot only requests the `Guilds` gateway intent in code for core operations. However, the **Message Content** intent is required in the Discord Developer Portal if you want to use the transcript features. Without it, transcripts will be empty.
 
 ## 6. Push the Database Schema
 

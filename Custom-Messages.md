@@ -226,10 +226,14 @@ Ticket open and welcome templates can use:
 - `{claimStatus}`
 - `{claimerId}`
 - `{claimerMention}`
+- `{claimerUsername}`
+- `{createdById}`
 - `{createdByMention}`
+- `{createdByUsername}`
 - `{reason}`
 - `{reason1}`, `{reason2}`, etc.
 - `{staffMentions}`
+- `{ticketId}`
 - `{ticketNumber}`
 - `{ticketTypeKey}`
 - `{ticketTypeName}`
@@ -245,13 +249,25 @@ Close channel and DM templates can use:
 - `{claimStatus}`
 - `{claimerId}`
 - `{claimerMention}`
+- `{claimerUsername}`
 - `{closerId}`
 - `{closerMention}`
 - `{closerName}`
+- `{createdById}`
+- `{createdByMention}`
+- `{createdByUsername}`
 - `{reason}`
+- `{ticketId}`
+- `{ticketNumber}`
+- `{ticketTypeKey}`
+- `{ticketTypeName}`
 - `{transcriptStatus}`
 - `{transcriptUrl}`
 - `{userId}`
+- `{username}`
+
+Close channel templates can also use:
+
 - `{deleteButtonCustomId}`
 
 ## Safe Customization Rules
@@ -305,4 +321,3 @@ ticketTypes: {
 ```
 
 `channelMessage` is posted in the ticket channel when the channel is kept. `dmMessage` is sent to the ticket opener when `tickets.close.dmUserOnClose` is enabled.
-

@@ -74,11 +74,20 @@ Close templates can use:
 - `{claimStatus}`
 - `{claimerId}`
 - `{claimerMention}`
+- `{claimerUsername}`
 - `{closerId}`
 - `{closerMention}`
 - `{closerName}`
+- `{createdById}`
+- `{createdByMention}`
+- `{createdByUsername}`
+- `{ticketId}`
+- `{ticketNumber}`
+- `{ticketTypeKey}`
+- `{ticketTypeName}`
 - `{channelId}`
 - `{userId}`
+- `{username}`
 
 ## Troubleshooting Transcripts
 

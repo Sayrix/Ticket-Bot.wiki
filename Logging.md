@@ -63,3 +63,32 @@ Examples:
 
 You can customize these files the same way as ticket message templates.
 
+Log templates can use:
+
+- `{actorId}`
+- `{actorMention}`
+- `{actorName}`
+- `{claimStatus}`
+- `{claimerId}`
+- `{claimerMention}`
+- `{claimerUsername}`
+- `{createdAt}`
+- `{createdById}`
+- `{createdByMention}`
+- `{createdByUsername}`
+- `{reason}`
+- `{targetId}`
+- `{targetMention}`
+- `{targetName}`
+- `{ticketAge}`
+- `{ticketChannelId}`
+- `{ticketChannelMention}`
+- `{ticketId}`
+- `{ticketNumber}`
+- `{ticketTypeKey}`
+- `{ticketTypeName}`
+- `{transcriptStatus}`
+- `{transcriptUrl}`
+- `{userId}`
+- `{username}`
+

@@ -4,7 +4,9 @@ This wiki targets the current v4 codebase. The old v3 docs can still be useful f
 
 ## Do I need privileged intents?
 
-No, not for the current v4 code. The bot uses the `Guilds` gateway intent. Server Members, Message Content, and Presence privileged intents are not required by the current codebase.
+No, not for core functionality. The bot uses the `Guilds` gateway intent. Server Members and Presence privileged intents are not required.
+
+However, the **Message Content** intent is required if you want full ticket transcripts. Without it, transcripts will not include the text of messages sent by users. Enable this in the Discord Developer Portal under the **Bot** tab.
 
 ## Where is ticket data stored?
 

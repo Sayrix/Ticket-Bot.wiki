@@ -66,8 +66,11 @@ channelNameTemplate: "{ticketNumber}-billing-{username}"
 Available tokens:
 
 - `{ticketNumber}`
+- `{ticketId}`
 - `{ticketTypeKey}`
 - `{ticketTypeName}`
+- `{createdById}`
+- `{createdByUsername}`
 - `{userId}`
 - `{username}`
 
@@ -87,9 +90,13 @@ Available tokens include:
 - `{claimStatus}`
 - `{claimerId}`
 - `{claimerMention}`
+- `{claimerUsername}`
+- `{createdById}`
 - `{createdByMention}`
+- `{createdByUsername}`
 - `{reason}`
 - `{reason1}`, `{reason2}`, up to the number of form questions
+- `{ticketId}`
 - `{ticketNumber}`
 - `{ticketTypeKey}`
 - `{ticketTypeName}`

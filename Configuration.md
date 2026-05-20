@@ -114,17 +114,28 @@ tickets: {
 Ticket channel templates can use:
 
 - `{ticketNumber}`
+- `{ticketId}`
 - `{ticketTypeKey}`
 - `{ticketTypeName}`
+- `{createdById}`
+- `{createdByUsername}`
 - `{userId}`
 - `{username}`
 
 Claim rename templates can also use:
 
 - `{claimerId}`
+- `{claimerMention}`
 - `{claimerUsername}`
 - `{createdById}`
+- `{createdByMention}`
 - `{createdByUsername}`
+- `{ticketId}`
+- `{ticketNumber}`
+- `{ticketTypeKey}`
+- `{ticketTypeName}`
+- `{userId}`
+- `{username}`
 
 ## Ticket Types
 

@@ -50,6 +50,14 @@ Replace the placeholder Discord IDs in `config/config.ts` before starting the co
 docker compose up -d --build
 ```
 
+### Apply Database Schema
+
+If this is a new installation or you just updated, apply the database schema:
+
+```bash
+docker compose exec bot bun run drizzle:push
+```
+
 View logs:
 
 ```bash
