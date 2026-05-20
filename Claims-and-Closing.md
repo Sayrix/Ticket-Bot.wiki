@@ -67,8 +67,8 @@ close: {
 | `deleteChannelOnClose` | Deletes the ticket channel after closing. |
 | `createTranscript` | Uploads a transcript through ticket.pm. |
 | `closeTicketCategoryId` | Moves closed tickets to this category when not deleting. |
-| `dmMessage` | Global close DM template. |
-| `channelMessage` | Global closed-channel template. |
+| `dmMessage` | Default close DM template reference. Ticket types can override it with the `ticketTypes.<type>.close.dmMessage` config key. |
+| `channelMessage` | Default closed-channel template reference. Ticket types can override it with the `ticketTypes.<type>.close.channelMessage` config key. |
 
 ## Close Flow
 

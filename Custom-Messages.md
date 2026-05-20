@@ -195,6 +195,29 @@ Common behavior:
 
 If a slot is missing, Ticket-Bot appends the controls in a safe fallback location.
 
+## Template References in Config
+
+Panel messages are selected from `panels.<panel>.message`.
+
+Ticket welcome messages are selected in this order:
+
+1. `ticketTypes.<type>.message`
+2. `tickets.defaultWelcomeMessage`
+
+Close DM messages are selected in this order:
+
+1. `ticketTypes.<type>.close.dmMessage`
+2. `tickets.close.dmMessage`
+3. `tickets/ticket-closed-dm`
+
+Close channel summary messages are selected in this order:
+
+1. `ticketTypes.<type>.close.channelMessage`
+2. `tickets.close.channelMessage`
+3. `tickets/ticket-closed`
+
+For example, `ticketTypes.billing.close.dmMessage: "tickets/ticket-closed-dm-billing"` resolves to `messages/tickets/ticket-closed-dm-billing.ts`.
+
 ## Ticket Open Tokens
 
 Ticket open and welcome templates can use:
@@ -258,4 +281,28 @@ ticketTypes: {
 ```
 
 Restart the bot. Existing ticket welcome messages are not automatically rewritten unless a workflow such as claim sync edits them.
+
+## Example: Custom Billing Close Messages
+
+Create:
+
+```text
+messages/tickets/ticket-closed-billing-custom.ts
+messages/tickets/ticket-closed-dm-billing-custom.ts
+```
+
+Then configure:
+
+```ts
+ticketTypes: {
+  billing: {
+    close: {
+      channelMessage: "tickets/ticket-closed-billing-custom",
+      dmMessage: "tickets/ticket-closed-dm-billing-custom"
+    }
+  }
+}
+```
+
+`channelMessage` is posted in the ticket channel when the channel is kept. `dmMessage` is sent to the ticket opener when `tickets.close.dmUserOnClose` is enabled.
 
