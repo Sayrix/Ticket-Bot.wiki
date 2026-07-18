@@ -10,6 +10,28 @@ Install:
 Ticket-Bot can also run built output with Node.js 20 or newer, but the documented setup path uses Bun.
 For Node.js and npm commands, see [Installation](Installation#run-with-nodejs-and-npm).
 
+If Bun is not installed yet, run the command for your operating system.
+
+Windows PowerShell:
+
+```powershell
+powershell -c "irm bun.sh/install.ps1 | iex"
+```
+
+macOS or Linux:
+
+```bash
+curl -fsSL https://bun.com/install | bash
+```
+
+Close and reopen your terminal, then check the installation:
+
+```bash
+bun --version
+```
+
+If `bun` is not recognized, see the [official Bun installation guide](https://bun.com/docs/installation). Linux users also need the `unzip` package installed.
+
 ## 2. Clone and Install
 
 ```bash

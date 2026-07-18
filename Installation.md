@@ -12,6 +12,30 @@ Ticket-Bot v4 expects:
 
 The project uses TypeScript, `@discordjs/core`, Drizzle, and a SQLite/libSQL database URL.
 
+### Install Bun
+
+If you do not already have Bun, install it from a terminal using the command for your operating system.
+
+Windows PowerShell:
+
+```powershell
+powershell -c "irm bun.sh/install.ps1 | iex"
+```
+
+macOS or Linux:
+
+```bash
+curl -fsSL https://bun.com/install | bash
+```
+
+Close and reopen your terminal after the installer finishes, then confirm Bun is available:
+
+```bash
+bun --version
+```
+
+If the command is not recognized, follow the PATH troubleshooting steps in the [official Bun installation guide](https://bun.com/docs/installation). Linux users also need the `unzip` package installed.
+
 ## Install Dependencies
 
 ```bash
@@ -136,4 +160,3 @@ When the bot starts, it:
 8. Syncs panel messages.
 9. Applies configured presence.
 10. Starts telemetry according to the config.
-
